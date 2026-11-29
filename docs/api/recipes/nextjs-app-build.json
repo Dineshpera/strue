@@ -12,8 +12,8 @@
   ],
   "notes": "The default template downloads Google Fonts during the build, so this needs open internet access.",
   "status": "verified",
-  "inspected_on": "2026-11-28",
-  "verified_streak_days": 16,
+  "inspected_on": "2026-11-29",
+  "verified_streak_days": 17,
   "files": {},
   "steps": [
     "npx create-next-app@latest app --yes --use-npm",
@@ -35,13 +35,13 @@
         "next": "16.4.6",
         "react": "19.3.0"
       },
-      "duration_s": 20.9,
+      "duration_s": 35.2,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/46134721162",
-      "finished_at": "2026-11-28T10:21:46Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-11-28/macos-latest.json",
-      "verify": "gh attestation verify results/2026-11-28/macos-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/46251660458",
+      "finished_at": "2026-11-29T10:20:18Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-11-29/macos-latest.json",
+      "verify": "gh attestation verify results/2026-11-29/macos-latest.json --repo Dineshpera/strue"
     },
     "ubuntu-latest": {
       "status": "pass",
@@ -49,13 +49,13 @@
         "next": "16.4.6",
         "react": "19.3.0"
       },
-      "duration_s": 20.7,
+      "duration_s": 37.5,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/46134721162",
-      "finished_at": "2026-11-28T10:21:59Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-11-28/ubuntu-latest.json",
-      "verify": "gh attestation verify results/2026-11-28/ubuntu-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/46251660458",
+      "finished_at": "2026-11-29T10:20:16Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-11-29/ubuntu-latest.json",
+      "verify": "gh attestation verify results/2026-11-29/ubuntu-latest.json --repo Dineshpera/strue"
     },
     "windows-latest": {
       "status": "pass",
@@ -63,13 +63,13 @@
         "next": "16.4.6",
         "react": "19.3.0"
       },
-      "duration_s": 179.4,
+      "duration_s": 189.8,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/46134721162",
-      "finished_at": "2026-11-28T10:26:31Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-11-28/windows-latest.json",
-      "verify": "gh attestation verify results/2026-11-28/windows-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/46251660458",
+      "finished_at": "2026-11-29T10:25:04Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-11-29/windows-latest.json",
+      "verify": "gh attestation verify results/2026-11-29/windows-latest.json --repo Dineshpera/strue"
     }
   },
   "history": [
@@ -135,6 +135,10 @@
     },
     {
       "date": "2026-11-28",
+      "status": "verified"
+    },
+    {
+      "date": "2026-11-29",
       "status": "verified"
     }
   ],
