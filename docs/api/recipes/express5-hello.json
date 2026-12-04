@@ -12,8 +12,8 @@
   ],
   "notes": "",
   "status": "verified",
-  "inspected_on": "2026-12-03",
-  "verified_streak_days": 20,
+  "inspected_on": "2026-12-04",
+  "verified_streak_days": 21,
   "files": {
     "app.mjs": "import express from \"express\";\n\nconst app = express();\napp.get(\"/\", (req, res) => res.json({ message: \"Hello World\" }));\napp.get(\"/files/*splat\", (req, res) => res.json({ path: req.params.splat }));\n\nconst server = app.listen(0, async () => {\n  const { port } = server.address();\n  const root = await (await fetch(`http://127.0.0.1:${port}/`)).json();\n  const file = await (await fetch(`http://127.0.0.1:${port}/files/a/b.txt`)).json();\n  server.close();\n  if (root.message !== \"Hello World\") throw new Error(\"root route failed\");\n  if (file.path.join(\"/\") !== \"a/b.txt\") throw new Error(\"wildcard route failed\");\n  console.log(\"strue-ok\");\n});\n",
     "stale.mjs": "import express from \"express\";\n\nconst app = express();\napp.get(\"*\", (req, res) => res.send(\"catch-all\"));\n"
@@ -39,13 +39,13 @@
       "versions": {
         "express": "5.3.0"
       },
-      "duration_s": 3.7,
+      "duration_s": 1.6,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/47002860249",
-      "finished_at": "2026-12-03T00:25:51Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-03/macos-latest.json",
-      "verify": "gh attestation verify results/2026-12-03/macos-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/47256815571",
+      "finished_at": "2026-12-04T03:09:01Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-04/macos-latest.json",
+      "verify": "gh attestation verify results/2026-12-04/macos-latest.json --repo Dineshpera/strue"
     },
     "ubuntu-latest": {
       "status": "pass",
@@ -55,23 +55,23 @@
       "duration_s": 1.9,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/47002860249",
-      "finished_at": "2026-12-03T00:25:03Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-03/ubuntu-latest.json",
-      "verify": "gh attestation verify results/2026-12-03/ubuntu-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/47256815571",
+      "finished_at": "2026-12-04T03:09:24Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-04/ubuntu-latest.json",
+      "verify": "gh attestation verify results/2026-12-04/ubuntu-latest.json --repo Dineshpera/strue"
     },
     "windows-latest": {
       "status": "pass",
       "versions": {
         "express": "5.3.0"
       },
-      "duration_s": 8.2,
+      "duration_s": 10.3,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/47002860249",
-      "finished_at": "2026-12-03T00:30:16Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-03/windows-latest.json",
-      "verify": "gh attestation verify results/2026-12-03/windows-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/47256815571",
+      "finished_at": "2026-12-04T03:14:47Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-04/windows-latest.json",
+      "verify": "gh attestation verify results/2026-12-04/windows-latest.json --repo Dineshpera/strue"
     }
   },
   "history": [
@@ -153,6 +153,10 @@
     },
     {
       "date": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "date": "2026-12-04",
       "status": "verified"
     }
   ],

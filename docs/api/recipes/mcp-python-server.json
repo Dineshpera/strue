@@ -11,8 +11,8 @@
   ],
   "notes": "",
   "status": "verified",
-  "inspected_on": "2026-12-03",
-  "verified_streak_days": 20,
+  "inspected_on": "2026-12-04",
+  "verified_streak_days": 21,
   "files": {
     "check.py": "import anyio\nfrom mcp import Client\nfrom mcp.server.mcpserver import MCPServer\n\nserver = MCPServer(\"demo\")\n\n\n@server.tool()\ndef add(a: int, b: int) -> int:\n    \"\"\"Add two numbers.\"\"\"\n    return a + b\n\n\nasync def main() -> None:\n    async with Client(server) as client:\n        tools = await client.list_tools()\n        assert [tool.name for tool in tools.tools] == [\"add\"]\n        result = await client.call_tool(\"add\", {\"a\": 2, \"b\": 3})\n        assert result.content[0].text == \"5\", result\n    print(\"strue-ok\")\n\n\nanyio.run(main)\n"
   },
@@ -36,39 +36,39 @@
       "versions": {
         "mcp": "2.3.0"
       },
-      "duration_s": 11.1,
+      "duration_s": 5.4,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/47002860249",
-      "finished_at": "2026-12-03T00:25:51Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-03/macos-latest.json",
-      "verify": "gh attestation verify results/2026-12-03/macos-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/47256815571",
+      "finished_at": "2026-12-04T03:09:01Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-04/macos-latest.json",
+      "verify": "gh attestation verify results/2026-12-04/macos-latest.json --repo Dineshpera/strue"
     },
     "ubuntu-latest": {
       "status": "pass",
       "versions": {
         "mcp": "2.3.0"
       },
-      "duration_s": 9.1,
+      "duration_s": 7.5,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/47002860249",
-      "finished_at": "2026-12-03T00:25:03Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-03/ubuntu-latest.json",
-      "verify": "gh attestation verify results/2026-12-03/ubuntu-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/47256815571",
+      "finished_at": "2026-12-04T03:09:24Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-04/ubuntu-latest.json",
+      "verify": "gh attestation verify results/2026-12-04/ubuntu-latest.json --repo Dineshpera/strue"
     },
     "windows-latest": {
       "status": "pass",
       "versions": {
         "mcp": "2.3.0"
       },
-      "duration_s": 15.7,
+      "duration_s": 19.8,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/47002860249",
-      "finished_at": "2026-12-03T00:30:16Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-03/windows-latest.json",
-      "verify": "gh attestation verify results/2026-12-03/windows-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/47256815571",
+      "finished_at": "2026-12-04T03:14:47Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-04/windows-latest.json",
+      "verify": "gh attestation verify results/2026-12-04/windows-latest.json --repo Dineshpera/strue"
     }
   },
   "history": [
@@ -150,6 +150,10 @@
     },
     {
       "date": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "date": "2026-12-04",
       "status": "verified"
     }
   ],
