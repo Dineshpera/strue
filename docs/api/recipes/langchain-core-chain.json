@@ -11,8 +11,8 @@
   ],
   "notes": "A stand-in function plays the model, so no API key is needed. The check proves the import paths and the pipe composition still work.",
   "status": "verified",
-  "inspected_on": "2026-12-08",
-  "verified_streak_days": 25,
+  "inspected_on": "2026-12-09",
+  "verified_streak_days": 26,
   "files": {
     "check.py": "from langchain_core.messages import AIMessage\nfrom langchain_core.output_parsers import StrOutputParser\nfrom langchain_core.prompts import ChatPromptTemplate\nfrom langchain_core.runnables import RunnableLambda\n\nprompt = ChatPromptTemplate.from_messages(\n    [(\"system\", \"You are terse.\"), (\"human\", \"{question}\")]\n)\nfake_model = RunnableLambda(\n    lambda value: AIMessage(content=\"echo:\" + value.to_messages()[-1].content)\n)\nchain = prompt | fake_model | StrOutputParser()\nassert chain.invoke({\"question\": \"hi\"}) == \"echo:hi\"\nprint(\"strue-ok\")\n"
   },
@@ -31,47 +31,33 @@
     }
   ],
   "os": {
-    "macos-latest": {
-      "status": "pass",
-      "versions": {
-        "langchain": "1.5.2",
-        "langchain-core": "1.9.2"
-      },
-      "duration_s": 16.0,
-      "failed_step": null,
-      "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/48067137120",
-      "finished_at": "2026-12-08T13:12:31Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-08/macos-latest.json",
-      "verify": "gh attestation verify results/2026-12-08/macos-latest.json --repo Dineshpera/strue"
-    },
     "ubuntu-latest": {
       "status": "pass",
       "versions": {
-        "langchain": "1.5.2",
+        "langchain": "1.5.3",
         "langchain-core": "1.9.2"
       },
-      "duration_s": 11.6,
+      "duration_s": 7.2,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/48067137120",
-      "finished_at": "2026-12-08T13:11:40Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-08/ubuntu-latest.json",
-      "verify": "gh attestation verify results/2026-12-08/ubuntu-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/48328083009",
+      "finished_at": "2026-12-09T14:48:20Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-09/ubuntu-latest.json",
+      "verify": "gh attestation verify results/2026-12-09/ubuntu-latest.json --repo Dineshpera/strue"
     },
     "windows-latest": {
       "status": "pass",
       "versions": {
-        "langchain": "1.5.2",
+        "langchain": "1.5.3",
         "langchain-core": "1.9.2"
       },
-      "duration_s": 20.7,
+      "duration_s": 19.5,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/48067137120",
-      "finished_at": "2026-12-08T13:17:06Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-08/windows-latest.json",
-      "verify": "gh attestation verify results/2026-12-08/windows-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/48328083009",
+      "finished_at": "2026-12-09T14:53:45Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-09/windows-latest.json",
+      "verify": "gh attestation verify results/2026-12-09/windows-latest.json --repo Dineshpera/strue"
     }
   },
   "history": [
@@ -173,6 +159,10 @@
     },
     {
       "date": "2026-12-08",
+      "status": "verified"
+    },
+    {
+      "date": "2026-12-09",
       "status": "verified"
     }
   ],
