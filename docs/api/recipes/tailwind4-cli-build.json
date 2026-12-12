@@ -12,8 +12,8 @@
   ],
   "notes": "",
   "status": "verified",
-  "inspected_on": "2026-12-11",
-  "verified_streak_days": 28,
+  "inspected_on": "2026-12-12",
+  "verified_streak_days": 29,
   "files": {
     "src/input.css": "@import \"tailwindcss\";\n",
     "index.html": "<!doctype html>\n<html>\n  <body>\n    <h1 class=\"text-3xl font-bold underline\">Hello</h1>\n  </body>\n</html>\n"
@@ -35,19 +35,33 @@
     }
   ],
   "os": {
+    "macos-latest": {
+      "status": "pass",
+      "versions": {
+        "tailwindcss": "4.3.5",
+        "@tailwindcss/cli": "4.3.5"
+      },
+      "duration_s": 4.6,
+      "failed_step": null,
+      "log_tail": "",
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/49000142347",
+      "finished_at": "2026-12-12T16:54:02Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-12/macos-latest.json",
+      "verify": "gh attestation verify results/2026-12-12/macos-latest.json --repo Dineshpera/strue"
+    },
     "ubuntu-latest": {
       "status": "pass",
       "versions": {
         "tailwindcss": "4.3.5",
         "@tailwindcss/cli": "4.3.5"
       },
-      "duration_s": 3.8,
+      "duration_s": 2.6,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/48843557309",
-      "finished_at": "2026-12-11T18:08:02Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-11/ubuntu-latest.json",
-      "verify": "gh attestation verify results/2026-12-11/ubuntu-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/49000142347",
+      "finished_at": "2026-12-12T16:53:15Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-12/ubuntu-latest.json",
+      "verify": "gh attestation verify results/2026-12-12/ubuntu-latest.json --repo Dineshpera/strue"
     },
     "windows-latest": {
       "status": "pass",
@@ -55,13 +69,13 @@
         "tailwindcss": "4.3.5",
         "@tailwindcss/cli": "4.3.5"
       },
-      "duration_s": 15.4,
+      "duration_s": 13.6,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/48843557309",
-      "finished_at": "2026-12-11T18:14:49Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-11/windows-latest.json",
-      "verify": "gh attestation verify results/2026-12-11/windows-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/49000142347",
+      "finished_at": "2026-12-12T16:59:23Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-12/windows-latest.json",
+      "verify": "gh attestation verify results/2026-12-12/windows-latest.json --repo Dineshpera/strue"
     }
   },
   "history": [
@@ -175,6 +189,10 @@
     },
     {
       "date": "2026-12-11",
+      "status": "verified"
+    },
+    {
+      "date": "2026-12-12",
       "status": "verified"
     }
   ],
