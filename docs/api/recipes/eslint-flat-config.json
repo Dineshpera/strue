@@ -12,7 +12,7 @@
   ],
   "notes": "",
   "status": "verified",
-  "inspected_on": "2026-12-14",
+  "inspected_on": "2026-12-15",
   "verified_streak_days": 30,
   "files": {
     "eslint.config.mjs": "import js from \"@eslint/js\";\nimport { defineConfig } from \"eslint/config\";\n\nexport default defineConfig([\n  { files: [\"**/*.js\"], plugins: { js }, extends: [\"js/recommended\"] },\n]);\n",
@@ -43,13 +43,13 @@
         "eslint": "10.17.0",
         "@eslint/js": "10.0.1"
       },
-      "duration_s": 4.3,
+      "duration_s": 4.5,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/49346369155",
-      "finished_at": "2026-12-14T17:21:51Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-14/ubuntu-latest.json",
-      "verify": "gh attestation verify results/2026-12-14/ubuntu-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/49653471113",
+      "finished_at": "2026-12-15T21:38:31Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-15/ubuntu-latest.json",
+      "verify": "gh attestation verify results/2026-12-15/ubuntu-latest.json --repo Dineshpera/strue"
     },
     "windows-latest": {
       "status": "pass",
@@ -57,20 +57,16 @@
         "eslint": "10.17.0",
         "@eslint/js": "10.0.1"
       },
-      "duration_s": 19.3,
+      "duration_s": 32.5,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/49346369155",
-      "finished_at": "2026-12-14T17:25:33Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-14/windows-latest.json",
-      "verify": "gh attestation verify results/2026-12-14/windows-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/49653471113",
+      "finished_at": "2026-12-15T21:44:16Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-15/windows-latest.json",
+      "verify": "gh attestation verify results/2026-12-15/windows-latest.json --repo Dineshpera/strue"
     }
   },
   "history": [
-    {
-      "date": "2026-11-14",
-      "status": "verified"
-    },
     {
       "date": "2026-11-15",
       "status": "verified"
@@ -185,6 +181,10 @@
     },
     {
       "date": "2026-12-14",
+      "status": "verified"
+    },
+    {
+      "date": "2026-12-15",
       "status": "verified"
     }
   ],
