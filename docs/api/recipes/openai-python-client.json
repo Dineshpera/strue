@@ -12,7 +12,7 @@
   ],
   "notes": "No network call is made and no real key is needed. The check proves the import path, the client constructor and the presence of the request surfaces.",
   "status": "verified",
-  "inspected_on": "2026-12-19",
+  "inspected_on": "2026-12-20",
   "verified_streak_days": 30,
   "files": {
     "check.py": "from openai import OpenAI\n\nclient = OpenAI(api_key=\"sk-not-a-real-key\")\nassert callable(client.responses.create)\nassert callable(client.chat.completions.create)\nassert callable(client.embeddings.create)\nprint(\"strue-ok\")\n",
@@ -38,46 +38,42 @@
       "versions": {
         "openai": "3.74.1"
       },
-      "duration_s": 8.2,
+      "duration_s": 7.4,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/50461880595",
-      "finished_at": "2026-12-19T07:52:22Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-19/macos-latest.json",
-      "verify": "gh attestation verify results/2026-12-19/macos-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/50599574286",
+      "finished_at": "2026-12-20T08:04:40Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-20/macos-latest.json",
+      "verify": "gh attestation verify results/2026-12-20/macos-latest.json --repo Dineshpera/strue"
     },
     "ubuntu-latest": {
       "status": "pass",
       "versions": {
         "openai": "3.74.1"
       },
-      "duration_s": 6.8,
+      "duration_s": 8.4,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/50461880595",
-      "finished_at": "2026-12-19T07:51:50Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-19/ubuntu-latest.json",
-      "verify": "gh attestation verify results/2026-12-19/ubuntu-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/50599574286",
+      "finished_at": "2026-12-20T08:04:39Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-20/ubuntu-latest.json",
+      "verify": "gh attestation verify results/2026-12-20/ubuntu-latest.json --repo Dineshpera/strue"
     },
     "windows-latest": {
       "status": "pass",
       "versions": {
         "openai": "3.74.1"
       },
-      "duration_s": 12.7,
+      "duration_s": 21.6,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/50461880595",
-      "finished_at": "2026-12-19T07:55:37Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-19/windows-latest.json",
-      "verify": "gh attestation verify results/2026-12-19/windows-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/50599574286",
+      "finished_at": "2026-12-20T08:10:09Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-20/windows-latest.json",
+      "verify": "gh attestation verify results/2026-12-20/windows-latest.json --repo Dineshpera/strue"
     }
   },
   "history": [
-    {
-      "date": "2026-11-19",
-      "status": "verified"
-    },
     {
       "date": "2026-11-20",
       "status": "verified"
@@ -192,6 +188,10 @@
     },
     {
       "date": "2026-12-19",
+      "status": "verified"
+    },
+    {
+      "date": "2026-12-20",
       "status": "verified"
     }
   ],
