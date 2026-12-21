@@ -13,7 +13,7 @@
   ],
   "notes": "",
   "status": "verified",
-  "inspected_on": "2026-12-20",
+  "inspected_on": "2026-12-21",
   "verified_streak_days": 30,
   "files": {},
   "steps": [
@@ -37,54 +37,50 @@
     "macos-latest": {
       "status": "pass",
       "versions": {
-        "vite": "8.4.4",
+        "vite": "8.4.5",
         "react": "19.3.1",
-        "typescript": "7.0.2"
+        "typescript": "7.1.2"
       },
-      "duration_s": 13.9,
+      "duration_s": 16.3,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/50599574286",
-      "finished_at": "2026-12-20T08:04:40Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-20/macos-latest.json",
-      "verify": "gh attestation verify results/2026-12-20/macos-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/50763695391",
+      "finished_at": "2026-12-21T08:52:16Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-21/macos-latest.json",
+      "verify": "gh attestation verify results/2026-12-21/macos-latest.json --repo Dineshpera/strue"
     },
     "ubuntu-latest": {
       "status": "pass",
       "versions": {
-        "vite": "8.4.4",
+        "vite": "8.4.5",
         "react": "19.3.1",
-        "typescript": "7.0.2"
+        "typescript": "7.1.2"
       },
-      "duration_s": 6.9,
+      "duration_s": 7.4,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/50599574286",
-      "finished_at": "2026-12-20T08:04:39Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-20/ubuntu-latest.json",
-      "verify": "gh attestation verify results/2026-12-20/ubuntu-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/50763695391",
+      "finished_at": "2026-12-21T08:51:22Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-21/ubuntu-latest.json",
+      "verify": "gh attestation verify results/2026-12-21/ubuntu-latest.json --repo Dineshpera/strue"
     },
     "windows-latest": {
       "status": "pass",
       "versions": {
-        "vite": "8.4.4",
+        "vite": "8.4.5",
         "react": "19.3.1",
-        "typescript": "7.0.2"
+        "typescript": "7.1.2"
       },
-      "duration_s": 35.8,
+      "duration_s": 21.7,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/50599574286",
-      "finished_at": "2026-12-20T08:10:09Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-20/windows-latest.json",
-      "verify": "gh attestation verify results/2026-12-20/windows-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/50763695391",
+      "finished_at": "2026-12-21T08:56:29Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-21/windows-latest.json",
+      "verify": "gh attestation verify results/2026-12-21/windows-latest.json --repo Dineshpera/strue"
     }
   },
   "history": [
-    {
-      "date": "2026-11-20",
-      "status": "verified"
-    },
     {
       "date": "2026-11-21",
       "status": "verified"
@@ -199,6 +195,10 @@
     },
     {
       "date": "2026-12-20",
+      "status": "verified"
+    },
+    {
+      "date": "2026-12-21",
       "status": "verified"
     }
   ],
