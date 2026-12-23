@@ -11,7 +11,7 @@
   ],
   "notes": "",
   "status": "verified",
-  "inspected_on": "2026-12-22",
+  "inspected_on": "2026-12-23",
   "verified_streak_days": 30,
   "files": {
     "check.py": "from pydantic import BaseModel, ValidationError, field_validator\n\n\nclass User(BaseModel):\n    id: int\n    name: str\n\n    @field_validator(\"name\")\n    @classmethod\n    def name_not_blank(cls, value: str) -> str:\n        if not value.strip():\n            raise ValueError(\"name must not be blank\")\n        return value\n\n\nuser = User.model_validate({\"id\": \"7\", \"name\": \"Asha\"})\nassert user.id == 7\nassert user.model_dump() == {\"id\": 7, \"name\": \"Asha\"}\nassert User.model_validate_json(user.model_dump_json()) == user\ntry:\n    User.model_validate({\"id\": 1, \"name\": \" \"})\nexcept ValidationError:\n    print(\"strue-ok\")\n"
@@ -31,13 +31,13 @@
         "pydantic": "2.14.4",
         "pydantic-core": "2.50.5"
       },
-      "duration_s": 3.1,
+      "duration_s": 4.0,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/51014821788",
-      "finished_at": "2026-12-22T08:51:12Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-22/macos-latest.json",
-      "verify": "gh attestation verify results/2026-12-22/macos-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/51289624815",
+      "finished_at": "2026-12-23T08:46:09Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-23/macos-latest.json",
+      "verify": "gh attestation verify results/2026-12-23/macos-latest.json --repo Dineshpera/strue"
     },
     "ubuntu-latest": {
       "status": "pass",
@@ -45,13 +45,13 @@
         "pydantic": "2.14.4",
         "pydantic-core": "2.50.5"
       },
-      "duration_s": 3.1,
+      "duration_s": 2.8,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/51014821788",
-      "finished_at": "2026-12-22T08:51:23Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-22/ubuntu-latest.json",
-      "verify": "gh attestation verify results/2026-12-22/ubuntu-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/51289624815",
+      "finished_at": "2026-12-23T08:45:34Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-23/ubuntu-latest.json",
+      "verify": "gh attestation verify results/2026-12-23/ubuntu-latest.json --repo Dineshpera/strue"
     },
     "windows-latest": {
       "status": "pass",
@@ -59,20 +59,16 @@
         "pydantic": "2.14.4",
         "pydantic-core": "2.50.5"
       },
-      "duration_s": 7.7,
+      "duration_s": 7.0,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/51014821788",
-      "finished_at": "2026-12-22T08:57:21Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-22/windows-latest.json",
-      "verify": "gh attestation verify results/2026-12-22/windows-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/51289624815",
+      "finished_at": "2026-12-23T08:50:29Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-23/windows-latest.json",
+      "verify": "gh attestation verify results/2026-12-23/windows-latest.json --repo Dineshpera/strue"
     }
   },
   "history": [
-    {
-      "date": "2026-11-22",
-      "status": "verified"
-    },
     {
       "date": "2026-11-23",
       "status": "verified"
@@ -187,6 +183,10 @@
     },
     {
       "date": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "date": "2026-12-23",
       "status": "verified"
     }
   ],
