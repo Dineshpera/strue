@@ -12,7 +12,7 @@
   ],
   "notes": "",
   "status": "verified",
-  "inspected_on": "2026-12-24",
+  "inspected_on": "2026-12-25",
   "verified_streak_days": 30,
   "files": {
     "eslint.config.mjs": "import js from \"@eslint/js\";\nimport { defineConfig } from \"eslint/config\";\n\nexport default defineConfig([\n  { files: [\"**/*.js\"], plugins: { js }, extends: [\"js/recommended\"] },\n]);\n",
@@ -43,13 +43,13 @@
         "eslint": "10.17.0",
         "@eslint/js": "10.0.1"
       },
-      "duration_s": 9.5,
+      "duration_s": 4.8,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/51548841543",
-      "finished_at": "2026-12-24T09:00:36Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-24/macos-latest.json",
-      "verify": "gh attestation verify results/2026-12-24/macos-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/51759072644",
+      "finished_at": "2026-12-25T08:59:15Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-25/macos-latest.json",
+      "verify": "gh attestation verify results/2026-12-25/macos-latest.json --repo Dineshpera/strue"
     },
     "ubuntu-latest": {
       "status": "pass",
@@ -57,13 +57,13 @@
         "eslint": "10.17.0",
         "@eslint/js": "10.0.1"
       },
-      "duration_s": 4.5,
+      "duration_s": 4.2,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/51548841543",
-      "finished_at": "2026-12-24T08:49:13Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-24/ubuntu-latest.json",
-      "verify": "gh attestation verify results/2026-12-24/ubuntu-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/51759072644",
+      "finished_at": "2026-12-25T08:59:30Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-25/ubuntu-latest.json",
+      "verify": "gh attestation verify results/2026-12-25/ubuntu-latest.json --repo Dineshpera/strue"
     },
     "windows-latest": {
       "status": "pass",
@@ -71,20 +71,16 @@
         "eslint": "10.17.0",
         "@eslint/js": "10.0.1"
       },
-      "duration_s": 33.9,
+      "duration_s": 29.7,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/51548841543",
-      "finished_at": "2026-12-24T08:54:45Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-24/windows-latest.json",
-      "verify": "gh attestation verify results/2026-12-24/windows-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/51759072644",
+      "finished_at": "2026-12-25T09:04:09Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-25/windows-latest.json",
+      "verify": "gh attestation verify results/2026-12-25/windows-latest.json --repo Dineshpera/strue"
     }
   },
   "history": [
-    {
-      "date": "2026-11-24",
-      "status": "verified"
-    },
     {
       "date": "2026-11-25",
       "status": "verified"
@@ -199,6 +195,10 @@
     },
     {
       "date": "2026-12-24",
+      "status": "verified"
+    },
+    {
+      "date": "2026-12-25",
       "status": "verified"
     }
   ],
