@@ -13,7 +13,7 @@
   ],
   "notes": "",
   "status": "verified",
-  "inspected_on": "2026-12-28",
+  "inspected_on": "2026-12-29",
   "verified_streak_days": 30,
   "files": {},
   "steps": [
@@ -34,6 +34,21 @@
   },
   "avoid": [],
   "os": {
+    "macos-latest": {
+      "status": "pass",
+      "versions": {
+        "vite": "8.4.6",
+        "react": "19.3.1",
+        "typescript": "7.1.2"
+      },
+      "duration_s": 15.4,
+      "failed_step": null,
+      "log_tail": "",
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/52491334365",
+      "finished_at": "2026-12-29T09:36:14Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-29/macos-latest.json",
+      "verify": "gh attestation verify results/2026-12-29/macos-latest.json --repo Dineshpera/strue"
+    },
     "ubuntu-latest": {
       "status": "pass",
       "versions": {
@@ -41,13 +56,13 @@
         "react": "19.3.1",
         "typescript": "7.1.2"
       },
-      "duration_s": 6.0,
+      "duration_s": 12.3,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/52268921137",
-      "finished_at": "2026-12-28T09:46:11Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-28/ubuntu-latest.json",
-      "verify": "gh attestation verify results/2026-12-28/ubuntu-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/52491334365",
+      "finished_at": "2026-12-29T09:30:38Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-29/ubuntu-latest.json",
+      "verify": "gh attestation verify results/2026-12-29/ubuntu-latest.json --repo Dineshpera/strue"
     },
     "windows-latest": {
       "status": "pass",
@@ -56,20 +71,16 @@
         "react": "19.3.1",
         "typescript": "7.1.2"
       },
-      "duration_s": 22.6,
+      "duration_s": 22.3,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/52268921137",
-      "finished_at": "2026-12-28T09:51:00Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-28/windows-latest.json",
-      "verify": "gh attestation verify results/2026-12-28/windows-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/52491334365",
+      "finished_at": "2026-12-29T09:35:23Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-29/windows-latest.json",
+      "verify": "gh attestation verify results/2026-12-29/windows-latest.json --repo Dineshpera/strue"
     }
   },
   "history": [
-    {
-      "date": "2026-11-28",
-      "status": "verified"
-    },
     {
       "date": "2026-11-29",
       "status": "verified"
@@ -184,6 +195,10 @@
     },
     {
       "date": "2026-12-28",
+      "status": "verified"
+    },
+    {
+      "date": "2026-12-29",
       "status": "verified"
     }
   ],

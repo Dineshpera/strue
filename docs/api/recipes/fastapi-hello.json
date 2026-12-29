@@ -12,7 +12,7 @@
   ],
   "notes": "",
   "status": "verified",
-  "inspected_on": "2026-12-28",
+  "inspected_on": "2026-12-29",
   "verified_streak_days": 30,
   "files": {
     "main.py": "from fastapi import FastAPI\n\napp = FastAPI()\n\n\n@app.get(\"/\")\ndef root():\n    return {\"message\": \"Hello World\"}\n",
@@ -27,42 +27,53 @@
   },
   "avoid": [],
   "os": {
-    "ubuntu-latest": {
+    "macos-latest": {
       "status": "pass",
       "versions": {
-        "fastapi": "0.169.1",
+        "fastapi": "0.170.1",
         "starlette": "1.11.2",
         "pydantic": "2.14.4"
       },
-      "duration_s": 10.4,
+      "duration_s": 18.9,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/52268921137",
-      "finished_at": "2026-12-28T09:46:11Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-28/ubuntu-latest.json",
-      "verify": "gh attestation verify results/2026-12-28/ubuntu-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/52491334365",
+      "finished_at": "2026-12-29T09:36:14Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-29/macos-latest.json",
+      "verify": "gh attestation verify results/2026-12-29/macos-latest.json --repo Dineshpera/strue"
+    },
+    "ubuntu-latest": {
+      "status": "pass",
+      "versions": {
+        "fastapi": "0.170.1",
+        "starlette": "1.11.2",
+        "pydantic": "2.14.4"
+      },
+      "duration_s": 12.6,
+      "failed_step": null,
+      "log_tail": "",
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/52491334365",
+      "finished_at": "2026-12-29T09:30:38Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-29/ubuntu-latest.json",
+      "verify": "gh attestation verify results/2026-12-29/ubuntu-latest.json --repo Dineshpera/strue"
     },
     "windows-latest": {
       "status": "pass",
       "versions": {
-        "fastapi": "0.169.1",
+        "fastapi": "0.170.1",
         "starlette": "1.11.2",
         "pydantic": "2.14.4"
       },
-      "duration_s": 27.8,
+      "duration_s": 33.7,
       "failed_step": null,
       "log_tail": "",
-      "run_url": "https://github.com/Dineshpera/strue/actions/runs/52268921137",
-      "finished_at": "2026-12-28T09:51:00Z",
-      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-28/windows-latest.json",
-      "verify": "gh attestation verify results/2026-12-28/windows-latest.json --repo Dineshpera/strue"
+      "run_url": "https://github.com/Dineshpera/strue/actions/runs/52491334365",
+      "finished_at": "2026-12-29T09:35:23Z",
+      "result_file": "https://github.com/Dineshpera/strue/blob/main/results/2026-12-29/windows-latest.json",
+      "verify": "gh attestation verify results/2026-12-29/windows-latest.json --repo Dineshpera/strue"
     }
   },
   "history": [
-    {
-      "date": "2026-11-28",
-      "status": "verified"
-    },
     {
       "date": "2026-11-29",
       "status": "verified"
@@ -177,6 +188,10 @@
     },
     {
       "date": "2026-12-28",
+      "status": "verified"
+    },
+    {
+      "date": "2026-12-29",
       "status": "verified"
     }
   ],
